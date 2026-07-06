@@ -1,0 +1,537 @@
+[2026-07-06 12:43:37] === Script Started ===
+[2026-07-06 12:43:37] Initial shop from GET/SESSION - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:43:37] Bearer token from header - none
+[2026-07-06 12:43:37] PostgreSQL database connection established
+[2026-07-06 12:43:37] PostgreSQL database connection successful
+[2026-07-06 12:43:37] Ensuring table exists: shopify_app
+[2026-07-06 12:43:37] Table already exists: shopify_app
+[2026-07-06 12:43:37] Checking if shop exists in PostgreSQL - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:43:37] Shop data from PostgreSQL - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_5f717510be23123f4d9940c9e9921f12
+    [session_access_token_expires_at] => 2026-07-06 13:39:35+05:30
+    [session_refresh_token] => shprt_1e6cea9a0775ed1018d8a49e6855373b
+    [session_refresh_token_expires_at] => 2026-10-04 12:39:35+05:30
+    [session_token_updated_at] => 2026-07-06 12:39:36+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:39:36+05:30
+    [status] => active
+)
+
+[2026-07-06 12:43:37] Shop record verified - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_5f717510be23123f4d9940c9e9921f12
+    [session_access_token_expires_at] => 2026-07-06 13:39:35+05:30
+    [session_refresh_token] => shprt_1e6cea9a0775ed1018d8a49e6855373b
+    [session_refresh_token_expires_at] => 2026-10-04 12:39:35+05:30
+    [session_token_updated_at] => 2026-07-06 12:39:36+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:39:36+05:30
+    [status] => active
+)
+
+[2026-07-06 12:43:37] === Script Ended Normally ===
+[2026-07-06 12:43:44] PostgreSQL database connection established
+[2026-07-06 12:43:44] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:43:44] Token request HTTP: 200 - {"access_token":"shpua_262283b1ad26f476b1305f0ef8cabd02","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_0d24f7ab9a759255ce8d496300c5521e","refresh_token_expires_in":7775999}
+[2026-07-06 12:43:44] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:43:44] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:43:43
+    [refresh_expires] => 2026-10-04 12:43:43
+)
+
+[2026-07-06 12:43:44] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:46:59] === Script Started ===
+[2026-07-06 12:46:59] Initial shop from GET/SESSION - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:46:59] Bearer token from header - none
+[2026-07-06 12:46:59] PostgreSQL database connection established
+[2026-07-06 12:46:59] PostgreSQL database connection successful
+[2026-07-06 12:46:59] Ensuring table exists: shopify_app
+[2026-07-06 12:46:59] Table already exists: shopify_app
+[2026-07-06 12:46:59] Checking if shop exists in PostgreSQL - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:46:59] Shop data from PostgreSQL - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_262283b1ad26f476b1305f0ef8cabd02
+    [session_access_token_expires_at] => 2026-07-06 13:43:43+05:30
+    [session_refresh_token] => shprt_0d24f7ab9a759255ce8d496300c5521e
+    [session_refresh_token_expires_at] => 2026-10-04 12:43:43+05:30
+    [session_token_updated_at] => 2026-07-06 12:43:44+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:43:44+05:30
+    [status] => active
+)
+
+[2026-07-06 12:46:59] Shop record verified - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_262283b1ad26f476b1305f0ef8cabd02
+    [session_access_token_expires_at] => 2026-07-06 13:43:43+05:30
+    [session_refresh_token] => shprt_0d24f7ab9a759255ce8d496300c5521e
+    [session_refresh_token_expires_at] => 2026-10-04 12:43:43+05:30
+    [session_token_updated_at] => 2026-07-06 12:43:44+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:43:44+05:30
+    [status] => active
+)
+
+[2026-07-06 12:46:59] === Script Ended Normally ===
+[2026-07-06 12:49:46] PostgreSQL database connection established
+[2026-07-06 12:49:46] Ensuring table exists: shopify_app
+[2026-07-06 12:49:46] Table already exists: shopify_app
+[2026-07-06 12:49:55] PostgreSQL database connection established
+[2026-07-06 12:49:55] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:49:55] Token request HTTP: 200 - {"access_token":"shpua_18f4d09178a7f8a26c9b6f245d4a432d","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_5d336333b472edc1e4940f02ee591af4","refresh_token_expires_in":7775999}
+[2026-07-06 12:49:55] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:49:55] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:49:54
+    [refresh_expires] => 2026-10-04 12:49:54
+)
+
+[2026-07-06 12:49:55] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:49:58] PostgreSQL database connection established
+[2026-07-06 12:49:58] Ensuring table exists: shopify_app
+[2026-07-06 12:49:58] Table already exists: shopify_app
+[2026-07-06 12:50:01] PostgreSQL database connection established
+[2026-07-06 12:50:01] Ensuring table exists: shopify_app
+[2026-07-06 12:50:01] Table already exists: shopify_app
+[2026-07-06 12:50:05] PostgreSQL database connection established
+[2026-07-06 12:50:05] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:50:05] Token request HTTP: 200 - {"access_token":"shpua_b275f1bdbcd3b1f91d21938a1e21b08b","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_2c9a03a8c338cb92296c6a217de5689e","refresh_token_expires_in":7775999}
+[2026-07-06 12:50:05] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:50:05] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:50:04
+    [refresh_expires] => 2026-10-04 12:50:04
+)
+
+[2026-07-06 12:50:05] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:50:11] PostgreSQL database connection established
+[2026-07-06 12:50:11] Ensuring table exists: shopify_app
+[2026-07-06 12:50:11] Table already exists: shopify_app
+[2026-07-06 12:50:14] PostgreSQL database connection established
+[2026-07-06 12:50:14] Ensuring table exists: shopify_app
+[2026-07-06 12:50:14] Table already exists: shopify_app
+[2026-07-06 12:50:20] PostgreSQL database connection established
+[2026-07-06 12:50:20] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:50:21] Token request HTTP: 200 - {"access_token":"shpua_3ecb08dab24e3b8304924677531c3cd4","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_733e94861f1c6d2bd5f3c5e2edb6413f","refresh_token_expires_in":7775999}
+[2026-07-06 12:50:21] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:50:21] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:50:20
+    [refresh_expires] => 2026-10-04 12:50:20
+)
+
+[2026-07-06 12:50:21] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:50:54] PostgreSQL database connection established
+[2026-07-06 12:50:54] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:50:55] Token request HTTP: 200 - {"access_token":"shpua_9b8c347b4b69a6c2a2f06e87f9912628","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_ad35a5846ce059d92cdd39da69bdf9a1","refresh_token_expires_in":7775999}
+[2026-07-06 12:50:55] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:50:55] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:50:54
+    [refresh_expires] => 2026-10-04 12:50:54
+)
+
+[2026-07-06 12:50:55] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:51:07] PostgreSQL database connection established
+[2026-07-06 12:51:07] Ensuring table exists: shopify_app
+[2026-07-06 12:51:07] Table already exists: shopify_app
+[2026-07-06 12:51:12] PostgreSQL database connection established
+[2026-07-06 12:51:12] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:51:13] Token request HTTP: 200 - {"access_token":"shpua_38dc44e5a4d2bdf2242395f7abd0b2c3","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_73d68ad5f9a301391cb56d54e8e49543","refresh_token_expires_in":7775999}
+[2026-07-06 12:51:13] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:51:13] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:51:12
+    [refresh_expires] => 2026-10-04 12:51:12
+)
+
+[2026-07-06 12:51:13] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:51:43] PostgreSQL database connection established
+[2026-07-06 12:51:43] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:51:44] Token request HTTP: 200 - {"access_token":"shpua_6f8267fddb2b0bf57e7ac63a76c0c2fd","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_78734ef96301bbd2dab652e5532e6c9c","refresh_token_expires_in":7775999}
+[2026-07-06 12:51:44] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:51:44] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:51:43
+    [refresh_expires] => 2026-10-04 12:51:43
+)
+
+[2026-07-06 12:51:44] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:51:50] === Script Started ===
+[2026-07-06 12:51:50] Initial shop from GET/SESSION - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:51:50] Bearer token from header - none
+[2026-07-06 12:51:50] PostgreSQL database connection established
+[2026-07-06 12:51:50] PostgreSQL database connection successful
+[2026-07-06 12:51:50] Ensuring table exists: shopify_app
+[2026-07-06 12:51:50] Table already exists: shopify_app
+[2026-07-06 12:51:50] Checking if shop exists in PostgreSQL - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:51:50] Shop data from PostgreSQL - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_6f8267fddb2b0bf57e7ac63a76c0c2fd
+    [session_access_token_expires_at] => 2026-07-06 13:51:43+05:30
+    [session_refresh_token] => shprt_78734ef96301bbd2dab652e5532e6c9c
+    [session_refresh_token_expires_at] => 2026-10-04 12:51:43+05:30
+    [session_token_updated_at] => 2026-07-06 12:51:44+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:51:44+05:30
+    [status] => active
+)
+
+[2026-07-06 12:51:50] Shop record verified - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_6f8267fddb2b0bf57e7ac63a76c0c2fd
+    [session_access_token_expires_at] => 2026-07-06 13:51:43+05:30
+    [session_refresh_token] => shprt_78734ef96301bbd2dab652e5532e6c9c
+    [session_refresh_token_expires_at] => 2026-10-04 12:51:43+05:30
+    [session_token_updated_at] => 2026-07-06 12:51:44+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:51:44+05:30
+    [status] => active
+)
+
+[2026-07-06 12:51:50] === Script Ended Normally ===
+[2026-07-06 12:51:53] PostgreSQL database connection established
+[2026-07-06 12:51:53] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:51:54] Token request HTTP: 200 - {"access_token":"shpua_ad6aa3e849757c61346e3040b5b587ae","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_406ca4ae65fe9ada3bf745ccbcb2b58c","refresh_token_expires_in":7775999}
+[2026-07-06 12:51:54] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:51:54] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:51:53
+    [refresh_expires] => 2026-10-04 12:51:53
+)
+
+[2026-07-06 12:51:54] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:52:41] PostgreSQL database connection established
+[2026-07-06 12:52:41] Ensuring table exists: shopify_app
+[2026-07-06 12:52:41] Table already exists: shopify_app
+[2026-07-06 12:52:51] PostgreSQL database connection established
+[2026-07-06 12:52:51] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:52:52] Token request HTTP: 200 - {"access_token":"shpua_590f23ea42998968a2950f7974db8c0a","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_b98c124394698f5f54ce4f1e52a8a0e2","refresh_token_expires_in":7775999}
+[2026-07-06 12:52:52] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:52:52] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:52:51
+    [refresh_expires] => 2026-10-04 12:52:51
+)
+
+[2026-07-06 12:52:52] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:52:55] PostgreSQL database connection established
+[2026-07-06 12:52:55] Ensuring table exists: shopify_app
+[2026-07-06 12:52:55] Table already exists: shopify_app
+[2026-07-06 12:52:58] PostgreSQL database connection established
+[2026-07-06 12:52:58] Ensuring table exists: shopify_app
+[2026-07-06 12:52:58] Table already exists: shopify_app
+[2026-07-06 12:53:01] PostgreSQL database connection established
+[2026-07-06 12:53:01] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:53:01] Token request HTTP: 200 - {"access_token":"shpua_8b248f5512081a70d2c5829dc5cb1ca2","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_9014bef8e35abedc51918711899350aa","refresh_token_expires_in":7775999}
+[2026-07-06 12:53:01] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:53:01] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:53:00
+    [refresh_expires] => 2026-10-04 12:53:00
+)
+
+[2026-07-06 12:53:01] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:53:06] PostgreSQL database connection established
+[2026-07-06 12:53:06] Ensuring table exists: shopify_app
+[2026-07-06 12:53:06] Table already exists: shopify_app
+[2026-07-06 12:53:12] PostgreSQL database connection established
+[2026-07-06 12:53:12] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:53:13] Token request HTTP: 200 - {"access_token":"shpua_81a0a4cf398aed550476d83c7747d805","scope":"read_customer_events,write_customers,write_products","expires_in":3598,"refresh_token":"shprt_49ccd720d4af67f4066352c37db1c685","refresh_token_expires_in":7775999}
+[2026-07-06 12:53:13] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3598
+)
+
+[2026-07-06 12:53:13] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:53:11
+    [refresh_expires] => 2026-10-04 12:53:12
+)
+
+[2026-07-06 12:53:13] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:53:48] PostgreSQL database connection established
+[2026-07-06 12:53:48] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:53:48] Token request HTTP: 200 - {"access_token":"shpua_dc848210d394a79bb79b4b6e41b561b4","scope":"read_customer_events,write_customers,write_products","expires_in":3599,"refresh_token":"shprt_031b0ef85e1330858df8801462223557","refresh_token_expires_in":7775999}
+[2026-07-06 12:53:48] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3599
+)
+
+[2026-07-06 12:53:48] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:53:47
+    [refresh_expires] => 2026-10-04 12:53:47
+)
+
+[2026-07-06 12:53:48] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:53:53] === Script Started ===
+[2026-07-06 12:53:53] Initial shop from GET/SESSION - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:53:53] Bearer token from header - none
+[2026-07-06 12:53:53] PostgreSQL database connection established
+[2026-07-06 12:53:53] PostgreSQL database connection successful
+[2026-07-06 12:53:53] Ensuring table exists: shopify_app
+[2026-07-06 12:53:53] Table already exists: shopify_app
+[2026-07-06 12:53:53] Checking if shop exists in PostgreSQL - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:53:53] Shop data from PostgreSQL - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_dc848210d394a79bb79b4b6e41b561b4
+    [session_access_token_expires_at] => 2026-07-06 13:53:47+05:30
+    [session_refresh_token] => shprt_031b0ef85e1330858df8801462223557
+    [session_refresh_token_expires_at] => 2026-10-04 12:53:47+05:30
+    [session_token_updated_at] => 2026-07-06 12:53:48+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:53:48+05:30
+    [status] => active
+)
+
+[2026-07-06 12:53:53] Shop record verified - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_dc848210d394a79bb79b4b6e41b561b4
+    [session_access_token_expires_at] => 2026-07-06 13:53:47+05:30
+    [session_refresh_token] => shprt_031b0ef85e1330858df8801462223557
+    [session_refresh_token_expires_at] => 2026-10-04 12:53:47+05:30
+    [session_token_updated_at] => 2026-07-06 12:53:48+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:53:48+05:30
+    [status] => active
+)
+
+[2026-07-06 12:53:53] === Script Ended Normally ===
+[2026-07-06 12:53:55] PostgreSQL database connection established
+[2026-07-06 12:53:55] Refreshing offline access token - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+)
+
+[2026-07-06 12:53:56] Token request HTTP: 200 - {"access_token":"shpua_ad9e930303e6aff8361da2560e9b7f3f","scope":"read_customer_events,write_customers,write_products","expires_in":3598,"refresh_token":"shprt_ab42c3c9afd3fa1b79528fd89a1c42be","refresh_token_expires_in":7775999}
+[2026-07-06 12:53:56] Token request success - Array
+(
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [expires_in] => 3598
+)
+
+[2026-07-06 12:53:56] Persisting tokens to PostgreSQL - Array
+(
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [has_access_token] => 1
+    [has_refresh_token] => 1
+    [access_expires] => 2026-07-06 13:53:54
+    [refresh_expires] => 2026-10-04 12:53:55
+)
+
+[2026-07-06 12:53:56] Tokens persisted successfully to PostgreSQL
+[2026-07-06 12:53:59] === Script Started ===
+[2026-07-06 12:53:59] Initial shop from GET/SESSION - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:53:59] Bearer token from header - none
+[2026-07-06 12:53:59] PostgreSQL database connection established
+[2026-07-06 12:53:59] PostgreSQL database connection successful
+[2026-07-06 12:53:59] Ensuring table exists: shopify_app
+[2026-07-06 12:53:59] Table already exists: shopify_app
+[2026-07-06 12:53:59] Checking if shop exists in PostgreSQL - boostify-zmwe3csr.myshopify.com
+[2026-07-06 12:53:59] Shop data from PostgreSQL - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_ad9e930303e6aff8361da2560e9b7f3f
+    [session_access_token_expires_at] => 2026-07-06 13:53:54+05:30
+    [session_refresh_token] => shprt_ab42c3c9afd3fa1b79528fd89a1c42be
+    [session_refresh_token_expires_at] => 2026-10-04 12:53:55+05:30
+    [session_token_updated_at] => 2026-07-06 12:53:56+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:53:56+05:30
+    [status] => active
+)
+
+[2026-07-06 12:53:59] Shop record verified - Array
+(
+    [id] => 1
+    [shop] => boostify-zmwe3csr.myshopify.com
+    [session_access_token] => shpua_ad9e930303e6aff8361da2560e9b7f3f
+    [session_access_token_expires_at] => 2026-07-06 13:53:54+05:30
+    [session_refresh_token] => shprt_ab42c3c9afd3fa1b79528fd89a1c42be
+    [session_refresh_token_expires_at] => 2026-10-04 12:53:55+05:30
+    [session_token_updated_at] => 2026-07-06 12:53:56+05:30
+    [installed_at] => 2026-07-06 10:32:14+05:30
+    [install_date] => 2026-07-06 10:32:14+05:30
+    [updated_at] => 2026-07-06 12:53:56+05:30
+    [status] => active
+)
+
+[2026-07-06 12:53:59] === Script Ended Normally ===
